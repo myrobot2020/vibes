@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe App Hub</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0f0f0f; color: white; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; }
+        .container { max-width: 500px; width: 100%; }
+        h1 { font-size: 32px; font-weight: 800; letter-spacing: -1px; margin-bottom: 8px; color: #FF4444; }
+        p { color: #888; margin-bottom: 40px; }
+        .app-card { background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 16px; padding: 20px; margin-bottom: 16px; display: flex; align-items: center; justify-content: space-between; transition: transform 0.2s; }
+        .app-card:active { transform: scale(0.98); }
+        .app-info h2 { margin: 0; font-size: 18px; }
+        .app-info span { font-size: 12px; color: #666; }
+        .download-btn { background: #FF4444; color: white; text-decoration: none; padding: 10px 20px; border-radius: 12px; font-weight: bold; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Vibe Hub</h1>
+        <p>Your private app cloud.</p>
+
+        <div class="app-card">
+            <div class="app-info">
+                <h2>Bionic Reader</h2>
+                <span>v1.0.0 • Speed Reading</span>
+            </div>
+            <a href="SpeedReader.apk" class="download-btn">GET</a>
+        </div>
+
+        <div class="app-card">
+            <div class="app-info">
+                <h2>AI Chatbot</h2>
+                <span>v1.0.0 • Database Assistant</span>
+            </div>
+            <a href="Chatbot.apk" class="download-btn">GET</a>
+        </div>
+
+        <div class="app-card">
+            <div class="app-info">
+                <h2>SysDesign Trainer</h2>
+                <span>v1.0.0 • Architecture</span>
+            </div>
+            <a href="SysDesign.apk" class="download-btn">GET</a>
+        </div>
+    </div>
+</body>
+</html>

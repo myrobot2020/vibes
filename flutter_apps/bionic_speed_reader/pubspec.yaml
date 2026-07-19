@@ -1,0 +1,25 @@
+name: bionic_speed_reader
+description: Bionic reading speed reader with red-center highlighting
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^6.1.1
+  path_provider: ^2.1.1
+  shared_preferences: ^2.2.2
+  syncfusion_flutter_pdfviewer: ^24.1.41
+  permission_handler: ^11.1.0
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
